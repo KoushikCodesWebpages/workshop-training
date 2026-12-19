@@ -24,6 +24,10 @@
     --slate-50: #f8fafc;
     --white: #ffffff;
 
+    --font-jakarta: 'Plus Jakarta Sans';
+    --font-inter: 'Inter';
+    --font-jetbrains: 'JetBrains Mono';
+
     --font-display: var(--font-jakarta), system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
     --font-sans: var(--font-inter), system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
     --font-mono: var(--font-jetbrains), ui-monospace, SFMono-Regular, Consolas, monospace;
