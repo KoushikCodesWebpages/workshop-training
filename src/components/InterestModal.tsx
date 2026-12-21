@@ -45,7 +45,7 @@ export function InterestModalProvider({ children }: { children: ReactNode }) {
         `- Category / Designation: ${role}\n` +
         `- Institution / Organization: ${org}\n` +
         `- Email: ${email}\n\n` +
-        `Kindly share the registration link and programme dates once announced.\n\n` +
+        `Kindly share the registration link for the programme scheduled from 7th June to 12th June 2027 once available.\n\n` +
         `Thank you.`
     );
 
@@ -88,8 +88,9 @@ export function InterestModalProvider({ children }: { children: ReactNode }) {
           </div>
 
           <p className="dialog-desc">
-            The official registration link and dates will be announced shortly. Submit your details
-            below to compose a pre-filled expression of interest directly to Coordinator{' '}
+            Scheduled from <strong>7th June to 12th June 2027</strong>. The official registration
+            link will be shared shortly. Submit your details below to compose a pre-filled
+            expression of interest directly to Coordinator{' '}
             <strong>{COORDINATOR_CONTACT.name}</strong>.
           </p>
 

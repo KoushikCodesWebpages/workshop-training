@@ -592,9 +592,7 @@ export default function HomePage() {
                 <dl className="detail-dl">
                   <div className="detail-row">
                     <dt>Programme Dates</dt>
-                    <dd>
-                      <span className="tba-pill">To be announced</span>
-                    </dd>
+                    <dd>7th June &ndash; 12th June 2027</dd>
                   </div>
                   <div className="detail-row">
                     <dt>Fee / Mode</dt>

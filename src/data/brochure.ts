@@ -42,7 +42,7 @@ export const HERO_TRACKS = [
 export const QUICK_STATS = [
   {
     label: 'Programme Dates',
-    value: 'To Be Announced',
+    value: '7th – 12th June 2027',
     note: '6 Full Training Days',
   },
   {
